@@ -1,11 +1,8 @@
 name: CI
+# Manual only: Actions minutes are kept for npm publishing. Run the checks
+# locally before pushing, or start this from the Actions tab (Run workflow).
 on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   lint:
